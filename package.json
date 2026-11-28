@@ -1,0 +1,9 @@
+{
+  "name": "sedmice-arena",
+  "version": "1.0.0",
+  "description": "Multiplayer trick-taking card game inspired by Sedmice",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"},
+  "engines": {"node": ">=18"}
+}
